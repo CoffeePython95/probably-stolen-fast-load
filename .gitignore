@@ -1,0 +1,24 @@
+# .NET build output
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Packaged builds
+dist/
+artifacts/
+*.zip
+
+# OS/editor noise
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+
+# Local analysis artifacts and internal notes
+docs/decompiled/
+docs/internal/
+reference/
+MODDING.md
+AGENTS.md

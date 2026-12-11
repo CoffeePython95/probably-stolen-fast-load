@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>fast_load</ID>
+  <Name>Fast Load</Name>
+  <Author>PtrkPtrk</Author>
+  <ModVersion>0.4.3</ModVersion>
+  <Description>Speeds up save loading by avoiding redundant item validation and by constructing item UI nodes directly under their final parent.</Description>
+
+  <GameVersions>
+    <Version>1.0.1.5</Version>
+  </GameVersions>
+
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>FastLoad.dll</Assembly>
+  </Assemblies>
+  <Capabilities />
+</Manifest>
